@@ -1,1 +1,5 @@
-Ward Restock (test site) by Autoprod: built site files only. Copyright (c) 2026 Autoprod. All rights reserved.
+# Ward Restock TEST — withdrawn
+
+This test app has been taken down and is no longer published.
+
+The previous GitHub Pages site at https://autoprod-dev.github.io/ward-restock-test/ has been disabled.
